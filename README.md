@@ -1,2 +1,2 @@
 # nabat-
-this project aims to identify defirents plants species. 
+this project aims to identify differents plants species. 
